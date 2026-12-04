@@ -21,15 +21,15 @@ public class part1 {
 	int count = 0;
 	for (int r = 0; r < rows; r++) {
 	    for (int c = 0; c < cols; c++) {
-		if (map.get(r).charAt(c) != '#') { continue; }
+			if (map.get(r).charAt(c) != '#') { continue; }
 
-		for (int size = 1; r + size < rows && c + size < cols; size++) {
-		    if (map.get(r).charAt(c + size) == '#' &&
-			map.get(r + size).charAt(c) == '#' &&
-			map.get(r + size).charAt(c + size) == '#') {
-			    count++;
+			for (int size = 1; r + size < rows && c + size < cols; size++) {
+		    	if (map.get(r).charAt(c + size) == '#' &&
+				map.get(r + size).charAt(c) == '#' &&
+				map.get(r + size).charAt(c + size) == '#') {
+			    	count++;
+				}
 			}
-		}
 	    }
 	}
 	System.out.println(count);
